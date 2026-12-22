@@ -111,7 +111,9 @@ Profit = (Delivery\ Fee - Operating\ Cost) \times Number\ of\ Orders
 \]
 
 ---
+
 <img width="694" height="179" alt="image" src="https://github.com/user-attachments/assets/76b119d1-f826-4ecd-83d0-2d0ae425c628" />
+
 ---
 
 ## Reinforcement Learning
